@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>3D-друк на замовлення | Bambu Lab A1</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f5f5f5;
+      color: #222;
+    }
+    header {
+      background: #111;
+      color: #fff;
+      padding: 40px 20px;
+      text-align: center;
+    }
+    header h1 { margin-bottom: 10px; }
+    .btn {
+      display: inline-block;
+      margin-top: 15px;
+      padding: 12px 24px;
+      background: #ff6a00;
+      color: #fff;
+      text-decoration: none;
+      border-radius: 6px;
+    }
+    section {
+      padding: 40px 20px;
+      max-width: 1100px;
+      margin: auto;
+      background: #fff;
+      margin-bottom: 20px;
+      border-radius: 10px;
+    }
+    h2 { color: #ff6a00; }
+    .steps {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+    }
+    .step {
+      background: #f0f0f0;
+      padding: 20px;
+      border-radius: 8px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 15px;
+    }
+    table, th, td { border: 1px solid #ccc; }
+    th, td {
+      padding: 12px;
+      text-align: left;
+    }
+    th { background: #eee; }
+    form input, form select, form textarea {
+      width: 100%;
+      padding: 10px;
+      margin-bottom: 12px;
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #111;
+      color: #fff;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>3D-друк на замовлення</h1>
+  <p>Швидко • Якісно • Доступно</p>
+  <p>Друк на <strong>Bambu Lab A1</strong></p>
+  <p>Виконавець: <strong>Макс</strong> | <strong>3Dmax.com</strong></p>
+  <a href="#order" class="btn">Замовити друк</a>
+</header>
+
+<section>
+  <h2>Як це працює</h2>
+  <div class="steps">
+    <div class="step">1️⃣ Надсилаєте 3D‑модель (STL, OBJ, STEP)</div>
+    <div class="step">2️⃣ Обираєте матеріал та розмір</div>
+    <div class="step">3️⃣ Я друкую на Bambu Lab A1</div>
+    <div class="step">4️⃣ Ви отримуєте готовий виріб</div>
+  </div>
+</section>
+
+<section>
+  <h2>Послуги та ціни</h2>
+  <p>Ціни формуються так, щоб <strong>не перевищувати пропозиції OLX та інших сервісів</strong>.</p>
+  <table>
+    <tr>
+      <th>Послуга</th>
+      <th>Ціна від</th>
+    </tr>
+    <tr>
+      <td>Малий друк (до 5 см)</td>
+      <td>від 300 грн</td>
+    </tr>
+    <tr>
+      <td>Середній друк (5–15 см)</td>
+      <td>від 800 грн</td>
+    </tr>
+    <tr>
+      <td>Великий друк (15+ см)</td>
+      <td>договірна</td>
+    </tr>
+    <tr>
+      <td>Допомога з 3D‑моделлю</td>
+      <td>від 300 грн</td>
+    </tr>
+  </table>
+</section>
+
+<section>
+  <h2>Матеріали</h2>
+  <ul>
+    <li>PLA – для фігурок, декору</li>
+    <li>PETG – міцні деталі</li>
+    <li>TPU – гнучкі елементи</li>
+  </ul>
+</section>
+
+<section id="order">
+  <h2>Форма замовлення</h2>
+  <form>
+    <input type="text" placeholder="Ваше ім'я" required />
+    <input type="tel" placeholder="Телефон / Telegram" required />
+    <input type="file" required />
+    <select>
+      <option>PLA</option>
+      <option>PETG</option>
+      <option>TPU</option>
+    </select>
+    <textarea placeholder="Коментар до замовлення"></textarea>
+    <button class="btn" type="submit">Надіслати</button>
+  </form>
+</section>
+
+<section>
+  <h2>Контакти</h2>
+  <p>📍 Черкаси, Україна</p>
+  <p>📞 Телефон / Telegram / Viber: <strong>+380 99 316 33 35</strong></p>
+</section>
+
+<footer>
+  <p>© 2026 Макс | 3Dmax.com | 3D-друк на замовлення (Bambu Lab A1)</p>
+</footer>
+
+</body>
+</html>
